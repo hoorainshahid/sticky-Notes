@@ -1,0 +1,140 @@
+body {
+    background-color: #4d4f52;
+    margin: 0;
+    padding: 0;
+}
+
+.heading {
+    background-color: #858689;
+    margin: auto;
+    border-radius: 8px;
+    width: 50%;
+    padding: 10px 0px 10px 10px;
+    display: flex;
+}
+
+.dot {
+    background-color: #166298;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: none;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.dot-1 {
+    background-color: green;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: none;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.fa-solid {
+    margin-top: 24px;
+    font-size: 30px;
+    margin-left: 10px;
+
+}
+
+button {
+    background-color: #6aaff8;
+    width: 160px;
+    height: 45px;
+    border: none;
+    margin-left: 200px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.container {
+    /* background-color: black; */
+    width: 80%;
+    height: 60vh;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.box-1 {
+    background-color: #f42d0c;
+    height: 200px;
+    width: 200px;
+    border: 2px solid white;
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+
+}
+
+.box-2 {
+    background-color: #166298;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-3 {
+    background-color: #c6d7b2;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-4 {
+    background-color: #381195;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-5 {
+    background-color: #feacac;
+    height: 200px;
+    width: 200px;
+    border: 2px solid white;
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-6 {
+    background-color: aquamarine;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-7 {
+    background-color: #809df8;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+
+.box-8 {
+    background-color: #fe9a36;
+    border: 2px solid white;
+    height: 200px;
+    width: 200px;
+    border-radius: 10px 10px 10px 0px;
+    box-shadow: 10px 10px 5px 2px black;
+}
+.text{
+    margin-left: 10px;
+}
